@@ -289,6 +289,18 @@ PROJECTS.unshift(...[
     "url": "https://ravindushamalka.artstation.com/projects/xd3dAE",
     "category": "3d",
     "image": "https://cdnb.artstation.com/p/assets/images/images/102/726/249/large/ravindu-shamalka-asset.webp?1790400399"
+  },
+  {
+    "title": "x-men by ravindu shamalka",
+    "url": "https://ravindushamalka.artstation.com/projects/31bA1A",
+    "category": "3d",
+    "image": "https://cdna.artstation.com/p/assets/images/images/104/311/184/large/ravindu-shamalka-img-1203.jpg?1795532008"
+  },
+  {
+    "title": "warrior  by ravindu shamalka",
+    "url": "https://ravindushamalka.artstation.com/projects/AoQAoz",
+    "category": "3d",
+    "image": "https://cdnb.artstation.com/p/assets/images/images/104/311/115/large/ravindu-shamalka-img-1205.jpg?1795531949"
   }
 ]);
 // END AUTOMATIC ARTSTATION PROJECTS
